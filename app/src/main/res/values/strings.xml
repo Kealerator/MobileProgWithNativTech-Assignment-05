@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BmiViewModel</string>
+    <string name="enter_weight">Enter weight in kilograms.</string>
+    <string name="enter_height">Enter height in meters.</string>
+    <string name="body_mass_index">Body mass index</string>
+    <string name="body_mass_index_is">Body mass index is %1$s</string>
+    <string name="height">Height (in meters)</string>
+    <string name="weight">Weight (in kilograms)</string>
+</resources>
